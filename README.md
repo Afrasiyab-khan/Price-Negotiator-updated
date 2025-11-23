@@ -88,6 +88,9 @@ python manage.py runserver
 * **Admin Panel:**
   [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/)
 
+* **Project is LIve on below link:**
+  [http://https://afrasiyab.pythonanywhere.com](http://https://afrasiyab.pythonanywhere.com/)
+
 ---
 
 ## **7️⃣ Default Admin Login**
